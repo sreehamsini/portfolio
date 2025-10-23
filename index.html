@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M. Sree Hamsini - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">HS</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi Everyone,<br>
+                I'm M. Sree Hamsini</h1>
+            <p class="hero-subtitle">B.Tech CSE Student (VIT-AP) |  Online BS Data Science (IIT Madras)</p>
+            
+            <p class="hero-description">
+                 I'm passionate about creating intelligent, data-driven systems that combine AI, Machine Learning, and Web Technologies to solve real-world problems with creativity and precision.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-portrait">
+                    <div class="portrait-circle">
+                        <div class="portrait-placeholder">
+                            <span>M.S.H</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-bio">
+                    <h2>👩‍💻 About Me</h2>
+                    <p class="about-text">
+                        I'm a dual-degree student pursuing B.Tech in Computer Science  from VIT-AP University and  an Online B.S. in Data Science from IIT Madras.
+                        My journey blends data analytics, AI/ML, and web development to create innovative, user-friendly digital experiences.
+                    </p>
+                    <p class="about-text">
+                        With a strong foundation in Python, Flask, React, and machine learning frameworks, I aim to bridge the gap between intelligent algorithms and intuitive design.
+                    </p>
+                </div>
+            
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>💼 Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="credit scren.png" alt="Credit I'Q">
+                    <h3> 1. Credit I'Q – Entity Risk Evaluation Platform</h3>
+                    <p>Tech Stack: Next.js, PostgreSQL, Tailwind, Gemini-Api, Clerk , Flask-Api, Ml models  <br>Developed during the BNP Paribas Hackathon, this AI-powered platform assesses corporate credit risk through real-time data and LLM insights. Integrated Gemini AI for natural language risk interpretation and built secure authentication using Clerk.<br>Features a scalable architecture combining machine learning (XGBoost) and LLM-based financial analysis with a clean, responsive interface.</p>
+                    <div class="tech-used">
+                        <span>Next.js</span>
+                        <span>Gemini Api</span>
+                        <span>Flaskapi</span>
+                        <span> Next.js</span>
+                        <span>XGBoost</span>
+                        <span>PostgreSQL</span>
+                        <span>Clerk</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="credit risk analysis.mp4" class="btn btn-small">View Demo</a>
+                        <a href="https://github.com/HEsanthosh/chennai-bnp-team23" class="btn btn-small btn-outline">🔗 GitHub Repository</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="meet screen.png" alt="Meeting Summarizer">
+                    <h3> 2. Meeting Summarizer</h3>
+                    <p>Tech Stack: Flask, React, Whisper, Transformers, PyTorch<br>Created an AI-powered web app that transcribes and summarizes meeting audio using OpenAI Whisper for transcription and Hugging Face Transformers for text summarization.<br>Built a modern React interface with interactive file upload, progress tracking, and smooth display of transcripts and summaries — all running locally for privacy and performance.</p>
+                    <div class="tech-used">
+                        <span>Flask</span>
+                        <span>React</span>
+                        <span>Whisper</span>
+                        <span>Transformers</span>
+                        <span>PyTorch</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="meeting summarizer.mp4" class="btn btn-small">View Demo</a>
+                        <a href="https://github.com/sreehamsini/MEETINGSUMMARIZERN" class="btn btn-small btn-outline">🔗 GitHub Repository</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="vehi scren.png" alt="Vehicle Parking Management System">
+                    <h3> 3. Vehicle Parking Management System</h3>
+                    <p>Tech Stack: Flask, SQLAlchemy, Chart.js, Bootstrap 5, Jinja2<br>Built a comprehensive parking automation system for 4-wheelers featuring admin dashboards, live occupancy tracking, and user booking management.<br>Integrated automatic spot allocation, session-based pricing, and detailed analytics dashboards — all within a dark-mode responsive design.</p>
+                    <div class="tech-used">
+                        <span>Flask</span>
+                        <span>SQLAlchemy</span>
+                        <span>Chart.js</span>
+                        <span>Bootstrap 5</span>
+                        <span>Jinja2</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="vehicle parking app.mp4" class="btn btn-small">View Demo</a>
+                        <a href="https://github.com/sreehamsini/vehicle-parking-system" class="btn btn-small btn-outline">🔗 GitHub Repository </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="bank scren.png" alt="Banking Term Deposit Prediction">
+                    <h3> 4. Banking Term Deposit Prediction Web App</h3>
+                    <p>🏢 Internship Project – Intrain Tech<br>Tech Stack: Flask, Scikit-Learn, Bootstrap, HTML/CSS<br>Developed a machine learning web application to predict customer subscription to term deposits using demographic and financial data.<br> Achieved 86.1% accuracy with the Logistic Regression model, outperforming other algorithms. Designed an interactive UI featuring real-time validation, confidence indicators, and actionable insights.</p>
+                    <div class="tech-used">
+                        <span>Flask</span>
+                        <span>Scikit-Learn</span>
+                        <span>Bootstrap</span>
+                        <span>Font Awesome</span>
+                        <span>HTML/CSS</span>
+                    </div>
+                    <div class="project-buttons">
+                        <a href="bank term desposit.mp4" class="btn btn-small" target="_blank">View Demo</a>
+                        <a href="https://github.com/sreehamsini/banking-term-deposit-prediction" class="btn btn-small btn-outline">🔗 GitHub Repository</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    
+                    <h3> 5. IoT-Based Patient Monitoring System</h3>
+                    <p>Tech Stack: Raspberry Pi Pico, ThingSpeak, MicroPython<br>Built an IoT prototype that continuously tracks patient vitals such as heart rate and temperature using sensors connected to a Raspberry Pi Pico.<br>Data is transmitted to ThingSpeak for real-time cloud visualization, enabling remote health monitoring and early anomaly detection.<br>Demonstrates skills in hardware-software integration, data streaming, and IoT dashboard creation.</p>
+                    <div class="tech-used">
+                        <span>Raspberry Pi Pico</span>
+                        <span>ThingSpeak</span>
+                        <span>MicroPython</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2> Skills</h2>
+            <div class="skills-content">
+                <div class="skills-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">SQL</span> 
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Postman</span>  
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">FlaskAPI</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">HTML/CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>AI & Machine Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Scikit-Learn</span>
+                        <span class="skill-tag">Pandas</span>
+                        <span class="skill-tag">NumPy</span>
+                        <span class="skill-tag">Matplotlib</span>
+                        <span class="skill-tag">PyTorch</span>
+                        <span class="skill-tag">Transformers</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Databases & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Mongodb</span>
+                        <span class="skill-tag"> Power Bi </span>
+                        <span class="skill-tag">Tableau  </span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h3>Operating System </h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="education">
+        <div class="container">
+            <h2>🎓 Education</h2>
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <h3>🎓 VIT-AP University</h3>
+                        <p class="degree">B.Tech Computer Science Engineering</p>
+                        <p class="duration">2022 – 2026</p>
+                        <p class="description">Specializing in software development, algorithms, and system design with a focus on practical applications.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <h3>🎓 IIT Madras</h3>
+                        <p class="degree">B.S. Data Science</p>
+                        <p class="duration">2022 – Present</p>
+                        <p class="description">Comprehensive program covering statistics, machine learning, data visualization, and big data technologies.</p>
+                    </div>
+                    <div class="timeline-marker"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2>🏅 Achievements</h2>
+            <div class="achievements-carousel">
+                <div class="achievement-item">
+                    <div class="achievement-icon">🥉</div>
+                    <h3>3rd Prize, SQL Competition</h3>
+                    <p>NGC Club, VIT-AP</p>
+                </div>
+                <div class="achievement-item">
+                    <div class="achievement-icon">💡</div>
+                    <h3>BNP Paribas  INNOVERSITE Hackathon 2025</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Let’s Connect 💬</h2>
+            <div class="contact-content">
+                <div class="contact-icons">
+                    <a href="https://github.com/sreehamsini" class="contact-icon">
+                        <div class="icon-bg">🧑‍💻</div>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/miriyala-sree-hamsini-4bab0a27a/" class="contact-icon">
+                        <div class="icon-bg">💼</div>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:sreehamsinimiriyala@gmail.com" class="contact-icon">
+                        <div class="icon-bg">📧</div>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 M. Sree Hamsini </p>
+        </div>
+    </footer>
+
+    <div class="scroll-indicator"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
